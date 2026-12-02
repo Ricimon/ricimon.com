@@ -1,3 +1,5 @@
+[![Netlify Status](https://api.netlify.com/api/v1/badges/265c618e-c41a-4640-a9f3-ce3408021f80/deploy-status)](https://app.netlify.com/projects/wondrous-donut-7bda4e/deploys)
+
 This is the code behind my personal website, https://ricimon.com.
 
 The template was taken from https://github.com/RyanFitzgerald/devblog, and is powered by [Gatsby](https://www.gatsbyjs.com/).
